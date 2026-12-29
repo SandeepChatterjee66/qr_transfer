@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.compression_cache.json
+.qr_transfer_decode_state.json
+.qr_video_decode_state.json
+*.egg-info/
+dist/
+build/
+.DS_Store
+config.yaml
