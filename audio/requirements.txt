@@ -1,0 +1,15 @@
+# Core (required)
+numpy>=1.26.0            # FFT, OFDM signal processing, array math
+
+# Compression (recommended)
+zstandard>=0.22.0        # Best compression ratio
+
+# Error correction (recommended)
+reedsolo>=1.7.0          # Reed-Solomon per-block repair
+
+# Live microphone (for --live mode, install one)
+sounddevice>=0.4.6       # Preferred: simple API
+# pyaudio>=0.2.14        # Alternative (requires portaudio)
+
+# Install all:
+# pip install numpy zstandard reedsolo sounddevice
