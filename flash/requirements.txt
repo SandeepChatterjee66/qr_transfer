@@ -1,0 +1,8 @@
+# Core (required)
+opencv-python>=4.9.0     # Video I/O, image processing, color detection
+numpy>=1.26.0            # Array operations
+
+# Compression (recommended)
+zstandard>=0.22.0        # Best compression
+
+# Install: pip install opencv-python numpy zstandard
