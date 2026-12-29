@@ -1,0 +1,22 @@
+# Core dependencies (required)
+qrcode[pil]>=7.4
+opencv-python>=4.9.0
+pyzbar>=0.1.9
+numpy>=1.26.0
+Pillow>=10.0.0
+
+# Optional: encryption
+cryptography>=42.0.0
+
+# Optional: Reed-Solomon error correction
+reedsolo>=1.7.0
+
+# Optional: web UI
+flask>=3.0.0
+
+# Optional: GPU encoding (system-level, not pip)
+# - FFmpeg with VideoToolbox (macOS) or NVENC (NVIDIA)
+# - Install FFmpeg: brew install ffmpeg (macOS) / apt install ffmpeg (Linux)
+
+# System dependencies (not pip):
+# - zbar library: brew install zbar (macOS) / apt install libzbar0 (Linux)
