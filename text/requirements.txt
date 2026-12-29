@@ -1,0 +1,15 @@
+# Core (required)
+zstandard>=0.22.0        # Zstandard compression (state-of-the-art)
+pyyaml>=6.0              # YAML config support
+
+# Reliability (recommended)
+reedsolo>=1.7.0          # Reed-Solomon per-chunk error correction
+
+# Security (optional)
+cryptography>=42.0.0     # AES-256-GCM encryption
+
+# Extras (optional)
+qrcode[pil]>=7.4         # QR code images per chunk
+flask>=3.0.0             # Web UI
+
+# Install all: pip install zstandard pyyaml reedsolo cryptography "qrcode[pil]" flask
